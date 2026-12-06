@@ -1,0 +1,11 @@
+{
+    "bookingdates": {
+        "checkin": "2026-12-08",
+        "checkout": "2026-12-11"
+    },
+    "bookingid": 15,
+    "depositpaid": false,
+    "firstname": "john",
+    "lastname": "doe",
+    "roomid": 11
+}
